@@ -1,6 +1,5 @@
 
 
 ⋆ ˚｡⋆୨୧˚　˚୨୧⋆｡˚ ⋆⋆ ˚｡⋆୨୧˚　˚୨୧⋆｡˚ ⋆    
-
-<img width="800" height="450" alt="Image" src="https://github.com/user-attachments/assets/3f16685e-42cb-4587-901d-4eb101e236a7" />
+<img width="540" height="400" alt="A16BEEDC-63A5-42F1-835F-4A0C29AA2598" src="https://github.com/user-attachments/assets/c91dc8f8-0199-4d5f-b712-82caa102c2c9" />
 
