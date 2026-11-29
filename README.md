@@ -1,8 +1,9 @@
 
 
-⋆ ˚｡⋆୨୧˚　˚୨୧⋆｡˚ ⋆  ⋆ ˚｡⋆୨୧˚　˚୨୧⋆｡˚ ⋆  
+⋆ ˚｡⋆୨୧˚　˚୨୧⋆｡˚ ⋆       .      ⋆ ˚｡⋆୨୧˚　˚୨୧⋆｡˚ ⋆  
 
-<img width="540" height="360" alt="F3CB672B-D0A4-48BD-A607-B7A769F77941" src="https://github.com/user-attachments/assets/f073288a-5b2c-49be-9c84-8f9298a368c7" />
+<img width="540" height="225" alt="2F484C97-6933-4E97-99F6-38D794CEF2E6" src="https://github.com/user-attachments/assets/551bc9dd-e304-4c81-8b78-19fbfc27bc7e" />
+
 
 <p align="center">
   <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=31e6b2ahwc2pxix4vrmphcqwljty&redirect=true">
